@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -356,7 +355,6 @@
 
 <main>
 
-  <!-- HOME -->
   <section class="hero" id="home">
 
     <div class="hero-content">
@@ -393,7 +391,6 @@
 
   </section>
 
-  <!-- FEATURED BOOK -->
   <section id="books">
 
     <p class="eyebrow">Our first publication</p>
@@ -417,8 +414,8 @@
         </p>
 
         <p class="price">
-          GH₵25.00
-          <small>Proposed Ghana launch price</small>
+          GH₵30.00
+          <small>Ghana launch price</small>
         </p>
 
         <a
@@ -432,7 +429,6 @@
 
   </section>
 
-  <!-- CATEGORIES -->
   <section id="categories">
 
     <p class="eyebrow">Discover our collections</p>
@@ -469,7 +465,6 @@
 
   </section>
 
-  <!-- LIBRARY -->
   <section id="library">
 
     <p class="eyebrow">Your reading space</p>
@@ -502,7 +497,6 @@
 
   </section>
 
-  <!-- ABOUT -->
   <section id="about">
 
     <p class="eyebrow">Our purpose</p>
@@ -518,7 +512,6 @@
 
   </section>
 
-  <!-- CONTACT -->
   <section id="contact">
 
     <p class="eyebrow">Get in touch</p>
@@ -562,7 +555,6 @@
     );
   }
 
-  // Register the InkAura Books service worker.
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function() {
       navigator.serviceWorker.register("./service-worker.js")
@@ -572,7 +564,6 @@
     });
   }
 
-  // Handle Android/Chrome app installation.
   let installPrompt = null;
 
   const installButton = document.getElementById("installButton");
@@ -598,7 +589,6 @@
     installPrompt = null;
   });
 
-  // Hide the installation button after successful installation.
   window.addEventListener("appinstalled", function() {
     installButton.hidden = true;
     installPrompt = null;
